@@ -15,7 +15,7 @@
 <br/>
 
 [![Explore My Portfolio](https://img.shields.io/badge/Explore%20My%20Portfolio-8B5CF6?style=for-the-badge&logo=firefox&logoColor=white)](https://saipraveenbali47-code.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bali-sai-praveen-cse-b8008934b)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-praveen-bali-89936a33a?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-5B21B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saipraveenbali47@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-4C1D95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saipraveenbali47-code)
 
@@ -275,7 +275,7 @@ current_focus:
 <div align="center">
 
 [![Gmail](https://img.shields.io/badge/Gmail-saipraveenbali47%40gmail.com-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saipraveenbali47@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bali%20Sai%20Praveen-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bali-sai-praveen-cse-b8008934b)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bali%20Sai%20Praveen-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-praveen-bali-89936a33a?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
 [![GitHub](https://img.shields.io/badge/GitHub-saipraveenbali47--code-4C1D95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saipraveenbali47-code)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Coming%20Soon-8B5CF6?style=for-the-badge&logo=firefox&logoColor=white)](#)
 
